@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title> Proyecto 2 </title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <h1 style="text-align: center;">Formulario para el ingreso a la carrera de PI (π)</h1>
+        
+        <div class="tarjeta-grandota">
+            <img class="imagen"src="https://i.pinimg.com/236x/2d/dc/76/2ddc76f7f7b58148c1da97089ea3a3a1.jpg">
+            <form name="formulario" id="formulario" novalidate>
+                <div>
+                    <label>Ingrese su nombre:</label>
+                    <input type="text" name="nombre" required style="height: 35px" placeholder="Nombre completo">
+                    <small class="error"></small>
+                </div>
+
+                <div>
+                    <label>Ingrese su correo electrónico:</label>
+                    <input type="email" name="correo" required style="height: 35px"placeholder="Correo electrónico">
+                    <small class="error"></small>
+                </div>
+
+                <div style="margin-top: 20px; margin-bottom: 20px;">
+                    <label>Ingrese su edad:</label>
+                    <input type="number" name="edad" required style="height: 35px" placeholder="Edad">
+                    <small class="error"></small>
+                </div>
+
+                <div style="margin-top: 20px">
+                    <label class="grupo-radio">Seleccione la distancia que desea correr:</label>
+
+                    <label class="radio-opcion">
+                      <input type="radio" name="pi" value="0.5pi" required>
+                      π/2 = 1.57km
+                    </label>
+
+                    <label class="radio-opcion">
+                       <input type="radio" name="pi" value="1pi">
+                       1π = 3.14km
+                    </label>
+
+                    <label class="radio-opcion">
+                      <input type="radio" name="pi" value="2pi">
+                      2π = 6.28km
+                    </label>
+
+                    <label class="radio-opcion">
+                      <input type="radio" name="pi" value="3pi">
+                      3π = 9.42km
+                    </label>
+
+                    <small class="error-radio"></small>
+                </div>
+
+                <div>
+                    <label>Indica la fecha para la cual deseas inscribirte:</label>
+                    <input type="date" name="fechaCarrera" class="fecha-carrera" min="2026-03-14" max="2026-03-15" required>
+                    <small class="error"></small>
+                </div>
+
+                <div style="margin-top: 20px">
+                    <label>Avisos sobre próximos eventos (opcional)</label>
+
+                    <label class="checkbox-opcion">
+                        <input type="checkbox" name="spamxd" value="si">
+                        Quiero seguir recibiendo correos de spam :D
+                    </label>
+                </div>
+
+                <input type="submit" class="submit-button" value="Enviar">
+            </form>
+        </div>
+        <script src="logicaproyecto.js"></script>
+    </body>
+
+    <footer>® Universidad del Caribe | All rights reserved</footer>
+</html>
